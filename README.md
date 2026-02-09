@@ -120,8 +120,8 @@
 
 ## 실행 화면
 
-사용 이미지
-![border](./uploads/0e62f752b6a64e20b79e116ab464fcae.jpg)
+### 사용 이미지
+<img src="./uploads/0e62f752b6a64e20b79e116ab464fcae.jpg" height="200">
 
 ### Resnet18
 
